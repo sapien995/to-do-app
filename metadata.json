@@ -1,0 +1,5 @@
+{
+  "name": "SmartTask AI",
+  "description": "A modern, intelligent To-Do application powered by Gemini. Features AI task breakdown, categorization, and a clean mobile-first interface.",
+  "requestFramePermissions": []
+}
